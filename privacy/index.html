@@ -1,38 +1,69 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ekaya Life 개인정보처리방침</title>
+<title>Ekaya Life 개인정보처리방침 · Privacy Policy</title>
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--mut:#666;--line:#ddd;--ac:#8a6a1f}
-@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#eee;--mut:#aaa;--line:#333;--ac:#e8c878}}
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--line:#ddd;--ac:#8a6a1f}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#eee;--line:#333;--ac:#e8c878}}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,"Noto Sans KR",sans-serif}
 main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+a{color:var(--ac)}
 h1{font-size:1.6rem;color:var(--ac)}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid var(--line);padding-bottom:.3rem}
-code{background:rgba(128,128,128,.15);padding:1px 5px;border-radius:4px;font-size:.9em}
+code{background:rgba(128,128,128,.15);padding:1px 5px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+article+article{margin-top:4rem;border-top:2px solid var(--line);padding-top:1rem}
 .t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:rgba(128,128,128,.12)}
 </style></head><body><main>
+<nav><a href="#ko">한국어</a> · <a href="#en">English</a></nav>
+<article id="ko">
 <h1>Ekaya Life 개인정보처리방침</h1>
-<p>시행일: 2026-09-28</p>
-<p>Ekaya Life(이하 "앱")는 알람·타이머·할 일·Keep·복약·일기·라디오·음악·LAN 메신저 등을 한 앱에서 쓰는 개인용 도구입니다.</p>
+<p>시행일: 2026-12-12</p>
+<p>Ekaya Life(이하 "앱")는 알람·타이머·할 일·Keep·복약·일기·장소 알림·명함·영수증·라디오·음악·LAN 메신저 등을 한 앱에서 쓰는 개인용 도구입니다.</p>
 <p>이 문서는 앱이 어떤 정보를 어디에 저장하고, 언제 기기 밖으로 내보내는지 설명합니다.</p>
 <h2>1. 요약</h2>
 <ul>
 <li><strong>개발자는 사용자의 정보를 수집하지 않습니다.</strong> 개발자 서버가 없고, 계정·회원가입·로그인이 없으며, 광고·분석·크래시 리포팅 SDK를 넣지 않았습니다.</li>
 <li>사용자가 입력하거나 만든 데이터(알람, 메모, 복약 기록, 일기, 사진, 메시지 등)는 <strong>기기 안에만</strong> 저장됩니다.</li>
-<li>기기 밖으로 나가는 통신은 아래 3항의 경우뿐이며, 모두 사용자가 그 기능을 쓸 때만 일어납니다.</li>
-<li>음성 인식(AI 에이전트 음성 입력)은 <strong>기기 안(온디바이스) 인식을 요청</strong>합니다. 오프라인 음성 인식을 지원하지 않는 기기에서는 음성 입력을 사용할 수 없다고 안내합니다. 다만 Android 12 이하 기기는 기기의 음성 인식 서비스(Google)가 온디바이스 여부를 앱에 알려 주지 않아, 그 서비스가 음성을 서버에서 처리할 수 있습니다. 이때 음성은 앱이 아니라 기기의 음성 인식 서비스가 처리하며 앱 개발자는 받지 않습니다.</li>
+<li>기기 밖으로 나가는 통신은 아래 3항의 경우뿐입니다. 앱 업데이트 확인을 빼면 모두 사용자가 그 기능을 쓸 때만 일어납니다.</li>
+<li><strong>위치</strong>는 장소 알림에서만 씁니다. 등록한 장소에 도착하거나 떠났는지는 <strong>앱을 닫아 두어도</strong> 확인하며, 이 판단은 기기 안에서 합니다. 장소를 고르려고 지도를 보거나 장소 이름을 검색할 때는 지도의 위치가 지도·검색 서비스로 나갑니다. 지도가 기기의 마지막 위치에서 열리거나 「지금 여기」를 누른 뒤라면 <strong>그 위치가 사용자가 있는 곳일 수 있습니다</strong>(3항).</li>
+<li>음성 입력(AI 에이전트·검색칸의 마이크 버튼)은 마이크 버튼을 눌렀을 때만 듣습니다. <strong>기기 안(온디바이스) 인식기가 있으면 그것을 쓰고</strong>, 없으면 기기의 음성 인식 서비스(대개 Google)를 씁니다. 그 서비스는 음성을 서버에서 처리할 수 있습니다. 어느 경우든 음성은 앱이 아니라 기기의 음성 인식 서비스가 처리하며 앱 개발자는 받지 않습니다.</li>
 </ul>
 <h2>2. 기기 안에 저장하는 정보</h2>
 <p>모두 앱 전용 저장소에 있으며, 앱을 삭제하면 함께 지워집니다.</p>
-<div class=t><table><thead><tr><th>종류</th><th>내용</th></tr></thead><tbody><tr><td>알람·타이머·습관·할 일</td><td>이름·시각·반복 규칙·완료 기록</td></tr><tr><td>Keep</td><td>사용자가 공유하거나 붙여 넣은 링크·텍스트·이미지, 제목·태그·카테고리, 쿠폰 바코드(기기 안에서 인식)</td></tr><tr><td>복약</td><td>약 이름·용량·복용 일정·복용 기록·재고·메모(건강 관련 정보에 해당할 수 있습니다)</td></tr><tr><td>일기</td><td>마음 일기의 글과 기분 점수, 하루 한 장 사진과 캡션</td></tr><tr><td>어디 뒀더라·식료품</td><td>물건 이름·사진·집 안 위치 이름, 식품과 유통기한</td></tr><tr><td>라디오·음악</td><td>즐겨찾기, 사용자가 고른 기기 안의 음악 파일 정보(재생 목록·재생 횟수)</td></tr><tr><td>LAN 메신저·무전기</td><td>대화 내용, 주고받은 파일, 저장된 음성 메시지, 닉네임, 페어링 키</td></tr><tr><td>설정</td><td>테마·알림·홈 화면 구성 등 앱 설정</td></tr><tr><td>진단 로그</td><td>앱 동작 기록(아래 참고)</td></tr></tbody></table></div>
+<div class="t"><table><thead><tr><th>종류</th><th>내용</th></tr></thead><tbody>
+<tr><td>알람·타이머·습관·할 일</td><td>이름·시각·반복 규칙·완료 기록</td></tr>
+<tr><td>Keep</td><td>사용자가 공유하거나 붙여 넣은 링크·텍스트·이미지, 제목·태그·카테고리, 쿠폰 바코드(기기 안에서 인식)</td></tr>
+<tr><td>복약</td><td>약 이름·용량·복용 일정·복용 기록·재고·메모(건강 관련 정보에 해당할 수 있습니다)</td></tr>
+<tr><td>일기</td><td>마음 일기의 글과 기분 점수, 하루 한 장 사진과 캡션</td></tr>
+<tr><td>어디 뒀더라·식료품</td><td>물건 이름·사진·집 안 위치 이름, 식품과 유통기한</td></tr>
+<tr><td>장소 알림</td><td>할 일 제목·메모, 사용자가 고른 장소의 이름·주소·좌표·반경, 알림 설정과 울린 시각. 울릴 때의 위치는 저장하지 않습니다</td></tr>
+<tr><td>명함</td><td>명함 사진, 이름·회사·전화번호·이메일·주소 등 명함에 적힌 정보, 태그·메모</td></tr>
+<tr><td>영수증</td><td>영수증 사진, 날짜·금액·상호·주소, 카드사와 카드 번호 일부(앞자리·끝 네 자리), 참석자 이름, 메모</td></tr>
+<tr><td>라디오·음악</td><td>즐겨찾기, 사용자가 고른 기기 안의 음악 파일 정보(재생 목록·재생 횟수), 받은 음악 파일과 가사</td></tr>
+<tr><td>LAN 메신저·무전기</td><td>대화 내용, 주고받은 파일, 저장된 음성 메시지, 닉네임, 페어링 키</td></tr>
+<tr><td>설정</td><td>테마·알림·홈 화면 구성 등 앱 설정</td></tr>
+<tr><td>진단 로그</td><td>앱 동작 기록(아래 참고)</td></tr>
+</tbody></table></div>
 <p><strong>진단 로그</strong>: 앱은 사후 점검을 위해 동작 기록을 기기 안에 최대 7일간 남깁니다. 기록에는 항목 ID·개수·오류 종류 같은 기술 정보만 남기며, 제목·이름·파일명·메시지 본문·IP 주소 같은 사용자 콘텐츠는 남기지 않도록 만들었습니다. 이 기록은 사용자가 설정의 로그 화면에서 "파일 로그 공유"를 직접 눌러야만 기기 밖으로 나갑니다.</p>
 <p><strong>Android 자동 백업</strong>: 앱은 Android의 자동 클라우드 백업(Google Drive 백업)을 사용하지 않도록 설정되어 있습니다.</p>
 <h2>3. 기기 밖으로 나가는 통신</h2>
-<p>아래 표에 없는 통신은 하지 않습니다.</p>
-<div class=t><table><thead><tr><th>언제</th><th>어디로</th><th>무엇을</th><th>비고</th></tr></thead><tbody><tr><td>Keep에 링크를 저장하거나 미리보기를 불러올 때(미리보기 자동 불러오기, 설정에서 끌 수 있음)</td><td>사용자가 저장한 <strong>링크의 대상 사이트</strong>와 그 사이트가 가리키는 이미지 서버</td><td>해당 주소로의 일반적인 웹 요청(기기의 IP 주소 포함)</td><td>사용자가 넣은 주소로만 요청합니다. 개발자를 거치지 않습니다. 사용자가 링크를 눌러 열면 기기의 브라우저가 그 사이트에 직접 접속합니다.</td></tr><tr><td>라디오에서 방송국을 검색·재생할 때</td><td>Radio Browser 공개 서버(<code>*.api.radio-browser.info</code>)</td><td>검색어(이름·장르·국가), 재생한 방송국 식별자</td><td>공개 커뮤니티 방송국 목록 서비스입니다.</td></tr><tr><td>라디오 방송을 재생할 때</td><td>각 방송사·스트리밍 업체의 서버</td><td>스트림 요청(기기의 IP 주소 포함)</td><td>아래 5항의 방송사 고지를 참고하세요.</td></tr><tr><td>AI 에이전트 모델을 처음 받을 때</td><td>Hugging Face(<code>huggingface.co</code>)</td><td>모델 파일 다운로드 요청(기기의 IP 주소 포함). 계정·토큰은 보내지 않습니다</td><td>사용자가 다운로드를 승인한 뒤에만 받습니다. 받은 뒤 추론은 기기 안에서 합니다.</td></tr><tr><td>쿠폰 이미지에서 바코드를 읽을 때</td><td>(기기 안 처리)</td><td>Google ML Kit 바코드 스캐너를 사용합니다. 이미지는 기기 밖으로 나가지 않습니다</td><td>ML Kit이 Google 안내에 따라 성능 진단 정보를 다룰 수 있습니다.</td></tr><tr><td>음성 입력을 쓸 때</td><td>(기기 안 처리)</td><td>Android 13 이상: 온디바이스 음성 인식으로 처리하며 서버로 보내지 않습니다. Android 12 이하: 기기의 음성 인식 서비스(Google)가 서버에서 처리할 수 있습니다</td><td>지원하지 않는 기기에서는 음성 입력이 꺼집니다.</td></tr></tbody></table></div>
+<p>아래 표에 없는 통신은 하지 않습니다. 어느 것도 개발자를 거치지 않습니다.</p>
+<div class="t"><table><thead><tr><th>언제</th><th>어디로</th><th>무엇을</th><th>비고</th></tr></thead><tbody>
+<tr><td>Keep에 링크를 저장하거나 미리보기를 불러올 때(미리보기 자동 불러오기, 설정에서 끌 수 있음)</td><td>사용자가 저장한 <strong>링크의 대상 사이트</strong>와 그 사이트가 가리키는 이미지 서버</td><td>해당 주소로의 일반적인 웹 요청(기기의 IP 주소 포함)</td><td>사용자가 넣은 주소로만 요청합니다. 개발자를 거치지 않습니다. 사용자가 링크를 눌러 열면 기기의 브라우저가 그 사이트에 직접 접속합니다.</td></tr>
+<tr><td>라디오에서 방송국을 검색·재생할 때</td><td>Radio Browser 공개 서버(<code>*.api.radio-browser.info</code>)</td><td>검색어(이름·장르·국가), 재생한 방송국 식별자</td><td>공개 커뮤니티 방송국 목록 서비스입니다.</td></tr>
+<tr><td>라디오 방송을 재생할 때</td><td>각 방송사·스트리밍 업체의 서버</td><td>스트림 요청(기기의 IP 주소 포함)</td><td>아래 5항의 방송사 고지를 참고하세요.</td></tr>
+<tr><td>장소 알림에서 장소 이름을 검색할 때(검색 버튼을 누를 때만)</td><td>카카오 로컬 검색(<code>dapi.kakao.com</code>). 한국 밖에서 찾은 결과가 없거나 카카오 검색을 쓸 수 없는 판에서는 OpenStreetMap Nominatim(<code>nominatim.openstreetmap.org</code>)</td><td>검색어와 지도 가운데 또는 그 둘레의 좌표(가까운 곳부터 보여 주려고), 기기의 IP 주소</td><td>지도는 저장한 장소가 있으면 그곳에서, 없으면 기기의 마지막 위치에서 열립니다. 지도를 옮기지 않고 검색하거나 「지금 여기」를 누른 뒤 검색하면 <strong>사용자가 있는 곳의 좌표가 나갈 수 있습니다.</strong> 검색하지 않고 지도를 길게 눌러 장소를 고를 수도 있습니다.</td></tr>
+<tr><td>장소 알림에서 장소를 고르려고 지도를 볼 때</td><td>OpenStreetMap 지도 서버(<code>tile.openstreetmap.org</code>)</td><td>화면에 보이는 지역의 지도 그림 요청, 기기의 IP 주소, 앱 이름</td><td>보고 있는 지역이 드러납니다. 장소를 고르는 화면에서만 지도를 불러옵니다.</td></tr>
+<tr><td>링크로 음악을 받을 때</td><td>사용자가 넣거나 공유한 <strong>링크의 대상 서버</strong>(Google Drive·Dropbox 등)</td><td>파일 다운로드 요청(기기의 IP 주소 포함)</td><td>사용자가 「다운로드」를 누른 뒤에만 받습니다.</td></tr>
+<tr><td>가사를 인터넷에서 찾을 때(기본 꺼짐 — 설정 「가사 다운로드」를 켠 경우만)</td><td>LRCLIB(<code>lrclib.net</code>)</td><td>곡명·가수·곡 길이(기기의 IP 주소 포함)</td><td>음악 파일이나 파일 경로는 보내지 않습니다.</td></tr>
+<tr><td>AI 에이전트 모델을 처음 받을 때</td><td>Hugging Face(<code>huggingface.co</code>)</td><td>모델 파일 다운로드 요청(기기의 IP 주소 포함). 계정·토큰은 보내지 않습니다</td><td>사용자가 다운로드를 승인한 뒤에만 받습니다. 받은 뒤 추론은 기기 안에서 합니다.</td></tr>
+<tr><td>쿠폰 바코드·페어링 QR을 읽거나 명함·영수증 사진에서 글자를 읽을 때</td><td>(기기 안 처리)</td><td>Google ML Kit의 바코드·글자 인식을 사용합니다. 이미지와 읽은 글자는 기기 밖으로 나가지 않습니다</td><td>ML Kit이 Google 안내에 따라 성능 진단 정보를 다룰 수 있습니다.</td></tr>
+<tr><td>앱 업데이트를 확인할 때(Android, 기본 켜짐 — 설정 「업데이트 확인」에서 끌 수 있음)</td><td>기기의 Play 스토어 앱(Google Play)</td><td>이 앱의 새 버전이 있는지 묻는 요청. Play 스토어가 이미 아는 앱 정보만 쓰며 사용자 데이터는 보내지 않습니다</td><td>앱을 받은 배포 채널에 묻는 것이며 개발자 서버가 아닙니다. 끄면 이 확인을 하지 않습니다.</td></tr>
+<tr><td>음성 입력을 쓸 때(마이크 버튼을 누른 동안)</td><td>기기의 음성 인식 서비스(대개 Google)</td><td>말한 음성. 기기 안 인식기가 있으면 기기 밖으로 나가지 않고, 없으면 그 서비스가 서버에서 처리할 수 있습니다</td><td>앱 개발자는 음성을 받지 않습니다. 마이크 버튼을 누르지 않으면 듣지 않습니다.</td></tr>
+</tbody></table></div>
 <h2>4. 같은 Wi-Fi(LAN) 안의 다른 기기와의 전송</h2>
 <p>메신저·무전기·기기 간 동기화·백업 보내기는 <strong>같은 네트워크 안의 다른 기기와 직접</strong> 통신합니다. 서버를 거치지 않습니다.</p>
 <ul>
 <li><strong>전송 범위</strong>: 대화 메시지, 파일, 음성(무전기), 동기화 대상 데이터(앱 데이터베이스 변경분, 미디어 파일, 일부 설정), 백업 파일을 사용자가 상대 기기와 연결했을 때 보냅니다. 기기를 찾기 위해 닉네임과 기기 식별자를 같은 네트워크에 알립니다(mDNS).</li>
+<li><strong>보내지 않는 것</strong>: 명함과 영수증은 기기 간 동기화에 싣지 않습니다. 사용자가 직접 만드는 백업 파일에는 들어갑니다.</li>
 <li><strong>암호화 여부</strong>: LAN 전송 구간은 <strong>암호화되지 않은 평문(ws://)</strong> 입니다. 같은 네트워크에 있는 제3자가 전송을 엿볼 수 있으므로, 신뢰할 수 있는 네트워크(집·개인 핫스팟)에서만 쓰기를 권장합니다.</li>
 <li><strong>연결 허용 범위</strong>: 새로 설치한 앱은 페어링하지 않은(인증되지 않은) 기기의 연결을 <strong>기본으로 허용하지 않습니다.</strong> 이전 버전에서 이미 메신저를 쓰던 설치본은 업데이트 뒤에도 기존 설정을 그대로 유지합니다. 이 허용 여부는 설정의 「네트워크」에서 언제든 바꿀 수 있습니다.</li>
 <li>상대 기기로 넘어간 데이터는 상대 기기의 소유자가 관리하며, 앱이 되돌릴 수 없습니다.</li>
@@ -40,15 +71,28 @@ code{background:rgba(128,128,128,.15);padding:1px 5px;border-radius:4px;font-siz
 <h2>5. 방송사 스트림에 관한 고지</h2>
 <p>방송사가 공개한 스트림 링크를 재생합니다. 콘텐츠 권리는 각 방송사에 있으며 요청 시 삭제합니다.</p>
 <h2>6. 앱이 요청하는 권한과 쓰임</h2>
-<div class=t><table><thead><tr><th>권한</th><th>쓰임</th></tr></thead><tbody><tr><td>마이크</td><td>AI 에이전트 음성 입력(온디바이스), 무전기 음성</td></tr><tr><td>알림</td><td>알람·타이머·복약·일기 알림</td></tr><tr><td>정확한 알람·전체 화면 알림</td><td>정한 시각에 울리는 알람과 알람 화면</td></tr><tr><td>음악·오디오 파일 읽기</td><td>사용자가 고른 기기 안의 음악을 재생</td></tr><tr><td>인터넷·Wi-Fi 멀티캐스트</td><td>위 3·4항의 통신, 같은 네트워크의 기기 찾기</td></tr><tr><td>백그라운드 재생(포그라운드 서비스)</td><td>라디오·음악 재생, AI 모델 다운로드 진행 표시</td></tr></tbody></table></div>
-<p>카메라 권한은 요청하지 않습니다. 사진 촬영은 기기의 카메라 앱을 통해 이루어지고, 앱은 사용자가 고른 사진만 받습니다.</p>
-<p>위치·연락처·문자·통화 기록·캘린더는 사용하지 않습니다.</p>
+<div class="t"><table><thead><tr><th>권한</th><th>쓰임</th></tr></thead><tbody>
+<tr><td>마이크</td><td>음성 입력(AI 에이전트·검색칸), 무전기 음성</td></tr>
+<tr><td>알림</td><td>알람·타이머·복약·일기 알림</td></tr>
+<tr><td>정확한 알람·전체 화면 알림</td><td>정한 시각에 울리는 알람과 알람 화면</td></tr>
+<tr><td>위치(정확한 위치·항상 허용)</td><td>장소 알림 — 등록한 장소에 도착하거나 떠날 때, 앱을 닫아 두었거나 쓰지 않을 때도 알립니다. 지도를 열 때 마지막 위치를, 「지금 여기」를 누르면 지금 위치를 한 번 읽습니다. 「항상 허용」을 묻기 전에 안내 화면을 먼저 보여 줍니다. 허용하지 않아도 다른 기능은 그대로 쓸 수 있습니다</td></tr>
+<tr><td>음악·오디오 파일 읽기</td><td>사용자가 고른 기기 안의 음악을 재생</td></tr>
+<tr><td>인터넷·Wi-Fi 멀티캐스트</td><td>위 3·4항의 통신, 같은 네트워크의 기기 찾기</td></tr>
+<tr><td>백그라운드 재생(포그라운드 서비스)</td><td>라디오·음악 재생, AI 모델 다운로드 진행 표시</td></tr>
+<tr><td>카메라</td><td>같은 Wi‑Fi의 다른 기기와 연결하는 페어링 QR을 읽을 때만 사용합니다. 영상은 이 기기 안에서만 처리하고 저장하거나 보내지 않습니다.</td></tr>
+</tbody></table></div>
+<p>사진 촬영은 기기의 카메라 앱을 통해 이루어지고, 앱은 사용자가 고른 사진만 받습니다. 카메라 권한을 허용하지 않아도 사진은 고를 수 있습니다.</p>
+<p>연락처·문자·통화 기록·캘린더는 읽지 않습니다. 명함의 「연락처에 추가」는 기기의 연락처 앱을 열어 명함 내용을 넘기고, 저장은 사용자가 그 앱에서 합니다.</p>
 <h2>7. 정보의 삭제</h2>
 <ul>
 <li><strong>앱 안에서 삭제</strong>: 각 항목을 지우면 기기에서 지워집니다. 앱 설정의 백업 화면에서 복원 파일을 만들 수 있고, 만든 백업 파일(zip)은 사용자가 정한 위치에 저장됩니다.</li>
 <li><strong>앱 삭제</strong>: 앱을 삭제하면 앱 전용 저장소의 모든 데이터가 지워집니다.</li>
 <li><strong>직접 관리하는 파일</strong>: 사용자가 내보낸 백업 파일, LAN으로 다른 기기에 보낸 파일, 다른 앱으로 공유한 내용은 사용자가 직접 지워야 합니다.</li>
 <li>개발자는 사용자의 정보를 보관하지 않으므로, 개발자에게 삭제를 요청해야 지워지는 정보는 없습니다.</li>
+</ul>
+<ul>
+<li><strong>위치 사용 중지</strong>: 장소 알림을 지우거나 끄면 그 장소를 더 지켜보지 않습니다. 기기 설정에서 위치 권한을 끌 수도 있습니다.</li>
+<li>카카오·OpenStreetMap·LRCLIB 등 3항의 서비스가 받은 요청 기록은 각 서비스의 방침에 따라 관리됩니다.</li>
 </ul>
 <h2>8. 아동의 정보</h2>
 <p>앱은 어린이를 대상으로 하지 않으며, 연령을 확인하거나 아동의 정보를 따로 수집하지 않습니다.</p>
@@ -57,4 +101,94 @@ code{background:rgba(128,128,128,.15);padding:1px 5px;border-radius:4px;font-siz
 <h2>10. 문의</h2>
 <p>개인정보 관련 문의: ekaya.jang@gmail.com</p>
 <p>방송사 스트림 삭제 요청도 위 연락처로 받습니다.</p>
+</article>
+<article id="en" lang="en">
+<h1>Ekaya Life Privacy Policy</h1>
+<p>Effective date: 2026-12-12</p>
+<p>Ekaya Life (the "app") is a personal toolkit that puts alarms, timers, to-dos, Keep, medication reminders, journals, place reminders, business cards, receipts, radio, music, a LAN messenger and more in one app.</p>
+<p>This policy explains what the app stores, where it stores it, and when anything leaves your device.</p>
+<h2>1. Summary</h2>
+<ul>
+<li><strong>The developer does not collect your information.</strong> There is no developer server, no account, sign-up or login, and no advertising, analytics or crash-reporting SDK.</li>
+<li>Everything you enter or create (alarms, notes, medication records, journals, photos, messages, etc.) is stored <strong>only on your device</strong>.</li>
+<li>The app only communicates outside your device in the cases listed in section 3. Apart from the app update check, this happens only when you use that feature.</li>
+<li><strong>Location</strong> is used only by place reminders. The app checks whether you have arrived at or left a saved place <strong>even when the app is closed</strong>, and that check happens on your device. When you view the map to pick a place or search for a place name, the map’s location is sent to the map or search service. If the map opened at your device’s last known location, or you tapped "Current location", <strong>that may be where you are</strong> (section 3).</li>
+<li>Voice input (the microphone button in the AI assistant and in search fields) only listens after you tap the microphone button. <strong>If the device has an on-device recognizer, the app uses it</strong>; otherwise it uses the device’s speech recognition service (usually Google), which may process your voice on its servers. Either way the voice is handled by the device’s speech recognition service, not by the app, and the developer never receives it.</li>
+</ul>
+<h2>2. Information stored on your device</h2>
+<p>All of it lives in the app’s private storage and is deleted when you uninstall the app.</p>
+<div class="t"><table><thead><tr><th>Type</th><th>What</th></tr></thead><tbody>
+<tr><td>Alarms, timers, habits, to-dos</td><td>Names, times, repeat rules, completion history</td></tr>
+<tr><td>Keep</td><td>Links, text and images you share or paste; titles, tags, categories; coupon barcodes (read on the device)</td></tr>
+<tr><td>Medication</td><td>Medicine names, doses, schedules, intake history, supply, notes (this may count as health information)</td></tr>
+<tr><td>Journals</td><td>Mind journal entries and mood scores; daily photos and captions</td></tr>
+<tr><td>Where is it · Pantry</td><td>Item names, photos, places in your home; food and expiry dates</td></tr>
+<tr><td>Place reminders</td><td>To-do titles and notes; the name, address, coordinates and radius of places you pick; reminder settings and when a reminder went off. Your location at that moment is not stored</td></tr>
+<tr><td>Business cards</td><td>Card photos; names, companies, phone numbers, emails, addresses and other details on the card; tags and notes</td></tr>
+<tr><td>Receipts</td><td>Receipt photos; dates, amounts, merchants, addresses; card issuer and part of the card number (first digits and last four); attendee names; notes</td></tr>
+<tr><td>Radio · Music</td><td>Favorites; information about music files you chose on the device (playlists, play counts); music files and lyrics you downloaded</td></tr>
+<tr><td>LAN messenger · Walkie-talkie</td><td>Conversations, files sent and received, saved voice messages, nickname, pairing keys</td></tr>
+<tr><td>Settings</td><td>Theme, notifications, home screen layout and other app settings</td></tr>
+<tr><td>Diagnostic logs</td><td>A record of app activity (see below)</td></tr>
+</tbody></table></div>
+<p><strong>Diagnostic logs</strong>: To help troubleshoot problems, the app keeps an activity log on the device for up to 7 days. It records only technical details such as item IDs, counts and error types, and is designed not to record your content such as titles, names, file names, message text or IP addresses. The log leaves your device only if you tap "Share log file" on the log screen in Settings.</p>
+<p><strong>Android Auto Backup</strong>: The app is configured not to use Android’s automatic cloud backup (Google Drive backup).</p>
+<h2>3. Communication outside your device</h2>
+<p>The app makes no network requests other than those in this table. None of them go through the developer.</p>
+<div class="t"><table><thead><tr><th>When</th><th>Where</th><th>What</th><th>Notes</th></tr></thead><tbody>
+<tr><td>When you save a link in Keep or load its preview (automatic previews can be turned off in Settings)</td><td>The <strong>site the link points to</strong> and the image servers that site refers to</td><td>A normal web request to that address (includes your device’s IP address)</td><td>Requests go only to addresses you entered, never through the developer. When you open a link, your device’s browser connects to the site directly.</td></tr>
+<tr><td>When you search for or play a station in Radio</td><td>The public Radio Browser servers (<code>*.api.radio-browser.info</code>)</td><td>Search terms (name, genre, country) and the ID of the station you played</td><td>A public, community-run station directory.</td></tr>
+<tr><td>When you play a radio stream</td><td>Each broadcaster’s or streaming provider’s servers</td><td>A stream request (includes your device’s IP address)</td><td>See the broadcaster notice in section 5.</td></tr>
+<tr><td>When you search for a place name in Place reminders (only when you tap search)</td><td>Kakao Local search (<code>dapi.kakao.com</code>). OpenStreetMap Nominatim (<code>nominatim.openstreetmap.org</code>) is used when a search outside Korea finds nothing, or in versions where Kakao search isn’t available</td><td>The search text, coordinates at or around the center of the map (to show nearby places first), and your device’s IP address</td><td>The map opens at a place you saved, or otherwise at your device’s last known location. If you search without moving the map, or after tapping "Current location", <strong>the coordinates of where you are may be sent.</strong> You can also pick a place by long-pressing the map without searching.</td></tr>
+<tr><td>When you view the map to pick a place in Place reminders</td><td>OpenStreetMap map servers (<code>tile.openstreetmap.org</code>)</td><td>Requests for map images of the area on screen, your device’s IP address and the app name</td><td>This reveals the area you are viewing. The map loads only on the place-picking screen.</td></tr>
+<tr><td>When you download music from a link</td><td>The <strong>server behind the link</strong> you entered or shared (Google Drive, Dropbox, etc.)</td><td>A file download request (includes your device’s IP address)</td><td>Downloaded only after you tap download.</td></tr>
+<tr><td>When the app looks up lyrics online (off by default; only if you turn on lyrics download in Settings)</td><td>LRCLIB (<code>lrclib.net</code>)</td><td>Song title, artist and length (includes your device’s IP address)</td><td>Music files and file paths are not sent.</td></tr>
+<tr><td>When you first download the AI assistant model</td><td>Hugging Face (<code>huggingface.co</code>)</td><td>A model file download request (includes your device’s IP address). No account or token is sent</td><td>Downloaded only after you approve it. After that, the model runs on your device.</td></tr>
+<tr><td>When the app checks for updates (Android; on by default — you can turn it off with "Check for updates" in Settings)</td><td>The Play Store app on your device (Google Play)</td><td>A request asking whether a newer version of this app exists. It uses only app information the Play Store already has and sends none of your data</td><td>This asks the store you installed the app from, not a developer server. When turned off, the app never makes this check.</td></tr>
+<tr><td>When you read a coupon barcode or pairing QR, or text from a business card or receipt photo</td><td>(Processed on the device)</td><td>Uses Google ML Kit barcode and text recognition. The image and the recognized text never leave your device</td><td>ML Kit may handle performance diagnostics as described by Google.</td></tr>
+<tr><td>When you use voice input (while the microphone button is on)</td><td>The device’s speech recognition service (usually Google)</td><td>Your speech. With an on-device recognizer it never leaves the device; otherwise that service may process it on its servers</td><td>The developer never receives your voice. Nothing is heard unless you tap the microphone button.</td></tr>
+</tbody></table></div>
+<h2>4. Transfers to other devices on the same Wi-Fi (LAN)</h2>
+<p>The messenger, walkie-talkie, device sync and "send backup" talk <strong>directly to other devices on the same network</strong>. Nothing goes through a server.</p>
+<ul>
+<li><strong>What is sent</strong>: Chat messages, files, voice (walkie-talkie), sync data (database changes, media files, some settings) and backup files are sent when you connect to another device. To be discoverable, your nickname and a device identifier are announced on the local network (mDNS).</li>
+<li><strong>What is not sent</strong>: Business cards and receipts are not included in device sync. They are included in backup files you create yourself.</li>
+<li><strong>Encryption</strong>: LAN transfers are <strong>unencrypted plain text (ws://)</strong>. Someone else on the same network could observe them, so we recommend using these features only on networks you trust (home, personal hotspot).</li>
+<li><strong>Who can connect</strong>: A new installation <strong>does not accept connections from unpaired (unauthenticated) devices by default.</strong> Installations that already used the messenger in an earlier version keep their existing setting after updating. You can change this at any time under "Network" in Settings.</li>
+<li>Data that reaches another device is managed by that device’s owner, and the app can’t take it back.</li>
+</ul>
+<h2>5. Broadcaster stream notice</h2>
+<p>Ekaya plays stream links that broadcasters make public; all content rights belong to the broadcasters, and we remove any stream on request.</p>
+<h2>6. Permissions the app requests and why</h2>
+<div class="t"><table><thead><tr><th>Permission</th><th>Used for</th></tr></thead><tbody>
+<tr><td>Microphone</td><td>Voice input (AI assistant, search fields), walkie-talkie voice</td></tr>
+<tr><td>Notifications</td><td>Alarm, timer, medication and journal notifications</td></tr>
+<tr><td>Exact alarms · full-screen notifications</td><td>Alarms that ring at the set time and the alarm screen</td></tr>
+<tr><td>Location (precise · allow all the time)</td><td>Place reminders — notifies you when you arrive at or leave a saved place, even when the app is closed or not in use. The app reads your last known location when the map opens, and your current location once when you tap "Current location". It shows an explanation screen before asking for "Allow all the time". Everything else works without this permission</td></tr>
+<tr><td>Read music and audio files</td><td>Playing music you choose on the device</td></tr>
+<tr><td>Internet · Wi-Fi multicast</td><td>The communication in sections 3 and 4, finding devices on the same network</td></tr>
+<tr><td>Background playback (foreground service)</td><td>Radio and music playback, AI model download progress</td></tr>
+<tr><td>Camera</td><td>Only to read the pairing QR that connects another device on the same Wi‑Fi. Video is processed on this device only and is never saved or sent.</td></tr>
+</tbody></table></div>
+<p>Photos are taken with your device’s camera app, and the app only receives the photos you choose. You can still pick photos without allowing camera access.</p>
+<p>The app doesn’t read contacts, SMS, call logs or calendars. "Add to contacts" on a business card opens your contacts app with the card details filled in, and you save it there.</p>
+<h2>7. Deleting your information</h2>
+<ul>
+<li><strong>In the app</strong>: Deleting an item removes it from your device. You can create a backup file in the app’s backup settings; the backup file (zip) is saved where you choose.</li>
+<li><strong>Uninstalling</strong>: Uninstalling the app deletes all data in its private storage.</li>
+<li><strong>Files you manage</strong>: Backup files you exported, files you sent to other devices over the LAN, and content you shared with other apps must be deleted by you.</li>
+<li>The developer doesn’t keep any of your information, so there is nothing that requires a deletion request to the developer.</li>
+</ul>
+<ul>
+<li><strong>Stopping location use</strong>: When you delete or turn off a place reminder, the app stops watching that place. You can also turn off the location permission in your device settings.</li>
+<li>Request records received by the services in section 3 (Kakao, OpenStreetMap, LRCLIB, etc.) are managed under each service’s own policy.</li>
+</ul>
+<h2>8. Children</h2>
+<p>The app is not directed at children, and it doesn’t check age or collect children’s information.</p>
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, we update this document and its effective date. Any change that makes the app collect new information or send it somewhere new will also be described in the app’s update notes.</p>
+<h2>10. Contact</h2>
+<p>Privacy questions: ekaya.jang@gmail.com</p>
+<p>Requests to remove a broadcaster stream go to the same address.</p>
+</article>
 </main></body></html>
